@@ -1,3 +1,3 @@
 - [首页](Home)
 - [支持的文件格式](支持的文件格式)
-- [接口设置教程 - DeekSeek](DeepSeek)
+- [接口设置教程 - DeekSeek](DeepSeek-接口设置教程)
