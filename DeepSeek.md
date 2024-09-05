@@ -3,7 +3,6 @@
 - 打开 [API Keys 页面](https://platform.deepseek.com/api_keys)，生成一个Key并复制保存，Key 的名字可以随便写；
 
 ## 设置应用
-- [可选步骤，需 Nvidia 显卡] 双击 `02_启用应用内GPU加速.bat`，等待自动配置完成，如果失败，可以多重试几次；
 - 用文本编辑器打开 `config.json` 文件，然后：
   - 将 `sk-no-key-required` 替换为前面生成的 `API Key`
   - 将 `http://localhost:8080/v1` 替换为 `https://api.deepseek.com`
