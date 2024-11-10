@@ -1,1 +1,4 @@
-Welcome to the KeywordGacha wiki!
+- [首页](Home)
+- [支持的文件格式](支持的文件格式)
+- [接口设置教程 - DeekSeek](DeepSeek)
+- [功能说明 - 黑名单](黑名单)
