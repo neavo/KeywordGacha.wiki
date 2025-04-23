@@ -8,6 +8,8 @@
   - 也可以直接在页面右上角点击 `一键开通所有模型`
 
 ## 设置应用
-- `接口管理` - `火山引擎` - `编辑接口`
-  - 将刚刚生成的 `密钥` 填入 `接口密钥` 区域
-  - 在 `模型名称` 区域填入 `deepseek-v3-250324`
+- 用文本编辑器打开 `config.json` 文件，然后：
+  - 将 `no_key_required` 替换为前面生成的 `密钥`
+  - 将 `http://localhost:8080/v1` 替换为 `https://ark.cn-beijing.volces.com/api/v3`
+  - 将 `no_name_required` 替换为 `deepseek-v3-250324`
+  - 将 `request_frequency_threshold` 下面的数值修改为 `32`
