@@ -7,4 +7,3 @@
   - [DeekSeek](DeepSeek)
 - 功能说明
   - [命令行模式](CLIMode)
-  - [文本替换](Replacement)
