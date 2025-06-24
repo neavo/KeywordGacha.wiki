@@ -4,6 +4,6 @@
   - [Google Gemini 免费接口](GoogleGeminiFree)
 - 接口设置
   - [火山引擎](VolcEngine)
-  - [DeekSeek](DeepSeek)
+  - [DeepSeek](DeepSeek)
 - 功能说明
   - [命令行模式](CLIMode)
